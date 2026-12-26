@@ -44,7 +44,7 @@ fun Jimmy() {
 ### 📱 Apps I've Worked On
 
 - 🚗 **Mobility** — Real-time tracking, dispatching & Maps — **Glidr** ([User](https://play.google.com/store/apps/details?id=com.tawajood.glidr) · [Driver](https://play.google.com/store/apps/details?id=com.tawajood.glidrdriver)).
-- 🛒 **E-Commerce** — Store & order management flows in [**TCarts**](https://play.google.com/store/apps/details?id=com.tawajood.tcarts_partners), plus **Mirror Me** *(Graduation Project, Flutter)* — a shopping app with virtual try-on to visualize clothes on yourself.
+- 🛒 **E-Commerce** — Store & order management flows in [**TCarts**](https://play.google.com/store/apps/details?id=com.tawajood.tcarts_partners), plus **Mirror Me** *(Graduation Project, Flutter)* — a shopping app with virtual try-on to visualize clothes on yourself ([Demo](https://drive.google.com/file/d/1cjtSbMkmbzfIzpNFfNbhvWAQJC2KHe23/view)).
 - 🏦 **Fintech** — Transfer flows & Compose UI *(Banque Misr internship)* — **Speedo Transfer** ([Demo](https://drive.google.com/file/d/13m9_e2IY6aWl0KlVqN_eEpTmd8deeGr4/view?usp=sharing)).
 - 📱 **Production Apps & Maintenance** — Maintaining live apps, shipping core features & stability fixes — **Aqrab Satha** ([User](https://play.google.com/store/apps/details?id=com.tawajood.aqrab_satha) · [Driver](https://play.google.com/store/apps/details?id=com.tawajood.aqrab_satha_driver)), [**Ebro**](https://play.google.com/store/apps/details?id=com.horizons.ebro&hl=en), [**KW Scrap**](https://play.google.com/store/apps/details?id=com.tawajood.scrap_alkuwait), [**Magmaa**](https://play.google.com/store/apps/details?id=com.tawajood.maraa), **Bel** *(User & Driver)*, and **BQ** *(User, Driver & Provider)*.
 
